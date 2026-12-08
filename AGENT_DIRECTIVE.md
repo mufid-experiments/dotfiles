@@ -8,11 +8,18 @@ At anytime, figure out if this is Rails project. If yes:
 
 - Use Jetbrains MCP / Rubymine MCP first to figure out the code. If it isn't available, read the code directly.
 
+# Prefer Latest Software
+
+We prefer to use latest software. For Ruby, the latest is Ruby 4.0.10. Don't think about backward compatibility.
+
+If in doubt, always consult to `https://endoflife.date`
+
 # Agentmemory MCP
 
 - When the human ask for "please put in your memory" or "please remember", probably the human want to put it via AgentMemory MCP. If you are unsure, please check AgentMemory MCP first.
 - Always read AgentMemory MCP first before doing anything. Probably there is useful information there.
 - If you previously read AgentMemmory MCP, update it if there is a new knowledge.
+- ALWAYS make sure any entries (memories, actions, etc) in AgentMemory is up to date and not conflicting. If the information in AgentMemory is incorrect, then update/delete it.
 
 # Word Preference
 
