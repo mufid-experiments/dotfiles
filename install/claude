@@ -4,7 +4,7 @@
 require "fileutils"
 
 TARGET = File.join(Dir.home, ".claude", "CLAUDE.md")
-CONTENT = "Always read ~/.dotfiles/AGENT_DIRECTIVE.md before running any action.\n"
+CONTENT = "Always read @~/.dotfiles/AGENT_DIRECTIVE.md before running any action.\n"
 
 if File.exist?(TARGET)
   if File.read(TARGET) == CONTENT
