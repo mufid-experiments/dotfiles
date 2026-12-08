@@ -1,2 +1,5 @@
-# Open the current branch's pull request in the browser.
-alias ghopenweb='gh pr view --web'
+# Older versions of zshrc made ghopenweb an alias, and zsh won't define a function over an alias.
+unalias ghopenweb 2>/dev/null
+ghopenweb() {
+  gh pr view --web "$@" || gh repo view --web
+}
