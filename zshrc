@@ -1,6 +1,8 @@
 # Worktree helpers (wt-create, wt-delete)
 export PATH="${MUFID_PERSONAL_DOTFILES_PATH:-$HOME/.dotfiles}/bin:$PATH"
 
+export LANG=en_US.UTF-8
+
 # One file per command in commands/.
 # ${0:A:h} is the directory of this file, so this works whatever the shell's current directory is.
 source "${0:A:h}/commands/gs"

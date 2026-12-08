@@ -35,6 +35,10 @@ To disable one, remove or comment out its line.
 `commands/` holds code that runs inside your shell (aliases, and functions that need to `cd`).
 `bin/` holds standalone scripts on your `PATH`.
 
+## Agent Skill
+
+    npx skills add mufid-experiments/fidstack --skill '*' --agent claude-code -g
+
 ## Worktree Helpers
 
 `install/zsh` adds `bin/` to your `PATH`, which provides:
