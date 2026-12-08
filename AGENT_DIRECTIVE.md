@@ -10,9 +10,9 @@ At anytime, figure out if this is Rails project. If yes:
 
 # Word Preference
 
-Please read `~/.dotfiles/AGENT_WORD_SELECTION.md`.
+Please read @~/.dotfiles/AGENT_WORD_SELECTION.md
 
 # Writing Code and Documentation
 
-Please read `~/.dotfiles/AGENT_WRITING_GUIDE.md`.
+Please read @~/.dotfiles/AGENT_WRITING_GUIDE.md
 

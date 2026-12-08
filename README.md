@@ -21,7 +21,7 @@ They are Ruby scripts and run on the system Ruby that ships with macOS.
 
 `install/claude` replaces `~/.claude/CLAUDE.md` with the following, backing up the old file if it differs:
 
-    Always read ~/.dotfiles/AGENT_DIRECTIVE.md before running any action.
+    Always read @~/.dotfiles/AGENT_DIRECTIVE.md before running any action.
 
 ## Commands
 
