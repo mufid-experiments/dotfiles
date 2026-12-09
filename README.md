@@ -1,6 +1,6 @@
 # Requirement
 
-- Ruby 4.0.9 via rbenv/rvm
+- Ruby 4.0.10 via rbenv/rvm
 - Mac M-series
 - macOS 27
 
@@ -15,7 +15,7 @@ On a new computer:
     install/claude
 
 The install scripts are idempotent, so they are safe to re-run (e.g. after pulling changes).
-They are Ruby scripts and run on the system Ruby that ships with macOS.
+They are Ruby scripts and run on the Ruby 4.0.10 from the requirement above.
 
 ## Claude Memory
 
