@@ -2,17 +2,23 @@
 
 This computer has Ruby installed. For scripts and one-off code, PREFER Ruby and AVOID Bash or Python scripts. Running shell commands is fine. Use another language only if the user explicitly asks for it, or if the project you're working in is already written in it.
 
-The `rvm` default is Ruby 4.0.10. It is a real release, newer than your training data may cover. Don't treat it as a mistake.
-
 At anytime, figure out if this is Rails project. If yes:
 
 - Use Jetbrains MCP / Rubymine MCP first to figure out the code. If it isn't available, read the code directly.
+
+# Tooling
+
+Prefer use platform-specific version manager.
+
+- Prefer `rvm` for managing Ruby version.
+- Prefer `sdkman` for managing Java version.
+- Prefer `nvm` for managing NodeJS version.
 
 # Prefer Latest Software
 
 We prefer to use latest software. For Ruby, the latest is Ruby 4.0.10. Don't think about backward compatibility.
 
-If in doubt, always consult to `https://endoflife.date`
+If in doubt, always consult to `https://endoflife.date`.
 
 # Agentmemory MCP
 
