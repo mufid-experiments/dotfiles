@@ -1,6 +1,6 @@
 # Requirement
 
-- Ruby 4.0.10 via rbenv/rvm
+- Ruby 4.1.0 via rbenv/rvm
 - Mac M-series
 - macOS 27
 
@@ -14,7 +14,7 @@ On a new computer:
     install/zsh
 
 `install/zsh` is idempotent, so it is safe to re-run (e.g. after pulling changes).
-It is a Ruby script and runs on the Ruby 4.0.10 from the requirement above.
+It is a Ruby script and runs on the Ruby 4.1.0 from the requirement above.
 
 ## Claude Code
 
