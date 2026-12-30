@@ -12,16 +12,21 @@ On a new computer:
     git clone git@github.com:mufid-experiments/dotfiles.git .dotfiles
     cd .dotfiles
     install/zsh
-    install/claude
 
-The install scripts are idempotent, so they are safe to re-run (e.g. after pulling changes).
-They are Ruby scripts and run on the Ruby 4.0.10 from the requirement above.
+`install/zsh` is idempotent, so it is safe to re-run (e.g. after pulling changes).
+It is a Ruby script and runs on the Ruby 4.0.10 from the requirement above.
 
-## Claude Memory
+## Claude Code
 
-`install/claude` replaces `~/.claude/CLAUDE.md` with the following, backing up the old file if it differs:
+The agent directive and the skills come from the [fidstack](https://github.com/mufid-experiments/fidstack) plugins:
 
-    Always read @~/.dotfiles/AGENT_DIRECTIVE.md before running any action.
+    claude plugin marketplace add mufid-experiments/fidstack
+    claude plugin install fidstack-personal@fidstack
+    claude plugin install fidstack-grad@fidstack
+    claude plugin install fidstack-exp@fidstack
+
+`fidstack-personal` gives Claude the directive in every session, so there is no `~/.claude/CLAUDE.md` to install.
+To get changes automatically, turn on auto-update for `fidstack` in the **Marketplaces** tab of `/plugin`.
 
 ## Commands
 
